@@ -7,7 +7,10 @@
   "prConcurrentLimit": 8,
   "prHourlyLimit": 3,
   "rangeStrategy": "bump",
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true,
+    "labels": ["dependency-dashboard"]
+  },
   "packageRules": [
     {
       "matchManagers": ["npm"],
