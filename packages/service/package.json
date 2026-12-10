@@ -22,8 +22,8 @@
     "test": "node --test api/v1/*.test.ts"
   },
   "dependencies": {
-    "@iconify/json": "^2.2.550",
-    "@iconify/utils": "^3.1.7",
+    "@iconify/json": "^2.2.568",
+    "@iconify/utils": "^3.1.8",
     "etag": "^1.8.1"
   },
   "devDependencies": {
