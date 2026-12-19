@@ -2,6 +2,9 @@ name: Semantic PR
 on:
   pull_request_target:
     types: [opened, edited, synchronize]
+# This workflow does not check out or execute pull request code.
+permissions:
+  pull-requests: write
 jobs:
   main:
-    uses: dallay/common-actions/.github/workflows/semantic-pull-request.yml@v2.9.0
+    uses: dallay/common-actions/.github/workflows/semantic-pr.yml@86e865951b0d2f10b547318035f14da57f794703 # v2.9.5
