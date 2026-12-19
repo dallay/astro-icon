@@ -1,8 +1,8 @@
 name: Semantic PR
 on:
-  pull_request_target:
-    types: [opened, edited, synchronize]
-# This workflow does not check out or execute pull request code.
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+# Forks receive a read-only token; title validation does not execute PR code.
 permissions:
   pull-requests: write
 jobs:
