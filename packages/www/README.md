@@ -39,6 +39,23 @@ All commands are run from the root of the project, from a terminal:
 | `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
 | `npm run astro -- --help` | Get help using the Astro CLI                     |
 
+## Search discovery
+
+Starlight generates `sitemap-index.xml` and `sitemap-0.xml` from the production
+`site` configured in Astro. The documentation-only `public/robots.txt` links to
+the sitemap, and `public/llms.txt` lists the published guides. Keep both files
+aligned with the deployed documentation when URLs change.
+
+From the monorepo root, validate the built sitemap, canonical URLs, and text
+files (using Python 3's standard library):
+
+```bash
+pnpm --filter www build
+python3 packages/www/tests/seo_test.py
+```
+
+The CI smoke job runs this validation after its workspace build.
+
 ## 👀 Want to learn more?
 
 Check out [Starlight’s docs](https://starlight.astro.build/), read [the Astro documentation](https://docs.astro.build), or jump into the [Astro Discord server](https://astro.build/chat).
