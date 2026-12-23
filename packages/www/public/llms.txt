@@ -1,0 +1,18 @@
+# Astro Icon
+
+> Astro Icon simplifies working with icons in Astro, including local SVG icons and Iconify icon sets.
+
+## Documentation
+
+- [Astro Icon](https://astro-icon-www-delta.vercel.app/): Overview and entry point.
+- [Getting started](https://astro-icon-www-delta.vercel.app/getting-started/): Install and configure Astro Icon in an existing Astro project.
+- [Customizing icons](https://astro-icon-www-delta.vercel.app/guides/customization/): Use local icons and icon sets.
+- [Components](https://astro-icon-www-delta.vercel.app/guides/components/): Use the Icon component.
+- [CSS and styling](https://astro-icon-www-delta.vercel.app/guides/styling/): Style icons with CSS.
+- [Deployment](https://astro-icon-www-delta.vercel.app/guides/deployment/): Optimize Astro Icon for different rendering modes.
+- [Upgrade to Astro Icon v1](https://astro-icon-www-delta.vercel.app/guides/upgrade/v1/): Migration guidance for v1.
+- [Configuration reference](https://astro-icon-www-delta.vercel.app/reference/configuration/): Astro Icon integration configuration options.
+
+## Optional
+
+- [Acknowledgements](https://astro-icon-www-delta.vercel.app/acknowledgements/): Project credits and community contributions.

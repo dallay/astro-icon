@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://astro-icon-www-delta.vercel.app/sitemap-index.xml
