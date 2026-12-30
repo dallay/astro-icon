@@ -16,7 +16,7 @@ overrides:
   yaml@>=2.0.0: '>=2.9.1'
   ws@>=8.0.0: '>=8.23.1'
   brace-expansion@<1.1.21: 1.1.21
-  tar@<=7.5.20: 8.0.2
+  tar@<=7.5.20: 8.1.9
 
 importers:
 
@@ -2949,8 +2949,8 @@ packages:
     engines: {node: '>=16'}
     hasBin: true
 
-  tar@8.0.2:
-    resolution: {integrity: sha512-1keL/dBVXwzliTinVjILeV/qZ2K3NNVFpg4JM1h3REOUJFamSLZmzVbCJXS6mF91//NwSaCbQ0gqmNwzE+ExCA==}
+  tar@8.1.9:
+    resolution: {integrity: sha512-Plyss5boVYRxjz6MJKWsEvXdCsIHqIheY/E/ZqbNIbsPhh0IBIvfumnSHzjeZT3tNV3k5+37+YR5sGoFi9ZIBg==}
     engines: {node: '>=22'}
 
   time-span@4.0.0:
@@ -4313,7 +4313,7 @@ snapshots:
       node-fetch: 2.6.9
       nopt: 8.1.0
       semver: 7.8.5
-      tar: 8.0.2
+      tar: 8.1.9
     transitivePeerDependencies:
       - encoding
       - supports-color
@@ -6328,7 +6328,7 @@ snapshots:
       picocolors: 1.1.1
       sax: 1.6.1
 
-  tar@8.0.2: {}
+  tar@8.1.9: {}
 
   time-span@4.0.0:
     dependencies:
